@@ -1,27 +1,29 @@
-# RealEstateAuctionsDapp
+# Real Estate Auctions dApp
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.3.
+A Web3 application for real estate auctions in a smart city, built as my **Master's thesis** project. The frontend is built with **Angular 18** and works with **Solidity** smart contracts on an Ethereum-compatible network.
 
-## Development server
+## Features
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Role selection: users choose how they take part in the platform
+- Auctioneer dashboard for adding real estate listings (add-listing modal)
+- Home page with real estate cards, a details modal and an image slider
+- Bidding section for placing bids on active auctions
 
-## Code scaffolding
+## Smart contracts
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- `RealEstateAuctionFactory.sol` – creates a new auction contract for each listing
+- `RealEstateAuction.sol` – auction logic for a single property
+- `UserRole.sol` – user roles
 
-## Build
+## Tech stack
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Angular 18 · TypeScript · Solidity · Web3
 
-## Running unit tests
+## Run locally
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+npm install
+ng serve
+```
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Open http://localhost:4200/.
